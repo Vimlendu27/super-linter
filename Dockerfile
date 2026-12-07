@@ -19,7 +19,7 @@ FROM goreleaser/goreleaser:v2.11.2 AS goreleaser
 FROM hadolint/hadolint:v2.12.0-alpine AS dockerfile-lint
 FROM registry.k8s.io/kustomize/kustomize:v5.8.3 AS kustomize
 FROM hashicorp/terraform:1.12.2 AS terraform
-FROM koalaman/shellcheck:v0.11.0 AS shellcheck
+FROM koalaman/shellcheck:v0.12.0 AS shellcheck
 FROM mstruebing/editorconfig-checker:4.0.2 AS editorconfig-checker
 FROM mvdan/shfmt:v3.14.1 AS shfmt
 FROM rhysd/actionlint:1.7.8 AS actionlint
